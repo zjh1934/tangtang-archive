@@ -88,3 +88,4 @@
 | R082 | `20261128k_lovers-new-clothes` | 给你买了新衣服 | `USER-REF-new-clothes` | 2026-11-28 |
 | R083 | `20261129bm_velvet-flower-shop` | 绒檐手作绒花铺 | `WIN-0020` | 2026-11-29 |
 | R084 | `20261129a_lovers-sleep-tight` | 我好累先睡觉了 | `SPR-0210` | 2026-11-28 |
+| R085 | `20261129bn_zisu-lodge` | 紫苏寮 | `PTY-0019` | 2026-11-29 |
