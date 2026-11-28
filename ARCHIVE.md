@@ -86,3 +86,4 @@
 | R080 | `20261128j_lovers-bedtime-wash` | 深夜洗漱台前的四下 | `LNG-0027` | 2026-11-28 |
 | R081 | `20261128bl_qingchuang-glass-flower-house` | 晴窗玻璃花房 | `USER-米白薄纱抹胸长裙` | 2026-11-28 |
 | R082 | `20261128k_lovers-new-clothes` | 给你买了新衣服 | `USER-REF-new-clothes` | 2026-11-28 |
+| R083 | `20261129bm_velvet-flower-shop` | 绒檐手作绒花铺 | `WIN-0020` | 2026-11-29 |
