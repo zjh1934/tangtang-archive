@@ -85,3 +85,4 @@
 | R079 | `20261128bk_ink-stick-shop` | 初冬入夜河埠头新开的墨锭铺「松烟」 | `AUT-0095` | 2026-11-28 |
 | R080 | `20261128j_lovers-bedtime-wash` | 深夜洗漱台前的四下 | `LNG-0027` | 2026-11-28 |
 | R081 | `20261128bl_qingchuang-glass-flower-house` | 晴窗玻璃花房 | `USER-米白薄纱抹胸长裙` | 2026-11-28 |
+| R082 | `20261128k_lovers-new-clothes` | 给你买了新衣服 | `USER-REF-new-clothes` | 2026-11-28 |
