@@ -89,3 +89,4 @@
 | R083 | `20261129bm_velvet-flower-shop` | 绒檐手作绒花铺 | `WIN-0020` | 2026-11-29 |
 | R084 | `20261129a_lovers-sleep-tight` | 我好累先睡觉了 | `SPR-0210` | 2026-11-28 |
 | R085 | `20261129bn_zisu-lodge` | 紫苏寮 | `PTY-0019` | 2026-11-29 |
+| R086 | `20261129bo_fuyan-silk-fan-sachet` | 拂烟缂丝团扇与香囊小铺 | `USER-LINLIN-20261129-CHEONGSAM-SHAWL` | 2026-11-29 |
