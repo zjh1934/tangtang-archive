@@ -1,4 +1,30 @@
-**琳琳 · 网页画廊** · 87 轮 348 图 · [🌐 网页画廊](https://zjh1934.github.io/tangtang-archive/) · [按场景](#按场景) · [按发型](#按发型) · [按月份](#按月份) · [台账](ARCHIVE.md) · [主页](README.md)
+**琳琳 · 网页画廊** · 88 轮 352 图 · [🌐 网页画廊](https://zjh1934.github.io/tangtang-archive/) · [按场景](#按场景) · [按发型](#按发型) · [按月份](#按月份) · [台账](ARCHIVE.md) · [主页](README.md)
+
+<a id="r088"></a>
+
+**R088 · 雪檐举机**
+
+`AUT-0032` · 黑茶棕中分齐肩发 · 禾木 · 初雪 · 木屋 · 2026-11 · source=yuanbao ｜ [本轮现场](rounds/20261130bq_snow-eave-camera/README.md) · [manifest](rounds/20261130bq_snow-eave-camera/manifest.json)
+
+[![01 正面 · R088](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/01_front.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/01_front.png)
+
+**01 正面**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/01_front.png) · [01 终稿 prompt](rounds/20261130bq_snow-eave-camera/01_front.md)
+
+[![02 侧身 · R088](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/02_side.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/02_side.png)
+
+**02 侧身**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/02_side.png) · [02 终稿 prompt](rounds/20261130bq_snow-eave-camera/02_side.md)
+
+[![03 坐姿 · R088](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/03_seat.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/03_seat.png)
+
+**03 坐姿**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/03_seat.png) · [03 终稿 prompt](rounds/20261130bq_snow-eave-camera/03_seat.md)
+
+[![04 特写 · R088](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/04_close.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/04_close.png)
+
+**04 特写**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130bq_snow-eave-camera/04_close.png) · [04 终稿 prompt](rounds/20261130bq_snow-eave-camera/04_close.md)
+
+> 你让我把相机举低点，我偏先把手举到头顶理头发，雪檐那道白边替我压在你肩上啦。 ／ 急什么呀，光才爬到我小腿呢，靴尖朝你点一下，你倒是站住。 ／ 蹲得比檐口还低，一小撮雪推到你鞋尖前三厘米，靴脱到一半我偏等你弯腰。 ／ 雪等停了，人也等到了，脚尖朝你刚站的地方点一下，算你乖。
+
+---
 
 <a id="r087"></a>
 
