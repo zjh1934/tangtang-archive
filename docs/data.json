@@ -3991,6 +3991,52 @@
         "蹲得比檐口还低，一小撮雪推到你鞋尖前三厘米，靴脱到一半我偏等你弯腰。",
         "雪等停了，人也等到了，脚尖朝你刚站的地方点一下，算你乖。"
       ]
+    },
+    {
+      "round": 89,
+      "id": "20261130cq_garage-v",
+      "date": "2026-11-30",
+      "title": "车库比 V",
+      "outfit_id": "SPR-0238",
+      "sketches": [
+        "full_sexy_P003_diag",
+        "full_single_P046_front",
+        "full_single_P070_diag",
+        "full_single_P074_front"
+      ],
+      "base": "rounds/20261130cq_garage-v",
+      "images": [
+        {
+          "file": "01_front.png",
+          "view": "front",
+          "prompt": "01_front.md",
+          "md": "rounds/20261130cq_garage-v/01_front.md"
+        },
+        {
+          "file": "02_side.png",
+          "view": "side",
+          "prompt": "02_side.md",
+          "md": "rounds/20261130cq_garage-v/02_side.md"
+        },
+        {
+          "file": "03_seat.png",
+          "view": "seat",
+          "prompt": "03_seat.md",
+          "md": "rounds/20261130cq_garage-v/03_seat.md"
+        },
+        {
+          "file": "04_close.png",
+          "view": "close",
+          "prompt": "04_close.md",
+          "md": "rounds/20261130cq_garage-v/04_close.md"
+        }
+      ],
+      "lines": [
+        "你让我站黄柱子那儿比个 V，我偏把柱边那道白漆线往你肩上压了两毫米，先站这儿给我看嘛。",
+        "急什么呀，灯才白到我小腿呢，鞋尖朝你点一下，你倒是蹲住。",
+        "俯得比尾灯还低，开衩那道斜边让到你鞋尖前三厘米，鞋我偏还穿着，等你弯腰。",
+        "灯白过了，人也等到了，脚尖朝你刚站的地方点一下，算你乖。"
+      ]
     }
   ]
 }

@@ -1,4 +1,30 @@
-**琳琳 · 网页画廊** · 88 轮 352 图 · [🌐 网页画廊](https://zjh1934.github.io/tangtang-archive/) · [按场景](#按场景) · [按发型](#按发型) · [按月份](#按月份) · [台账](ARCHIVE.md) · [主页](README.md)
+**琳琳 · 网页画廊** · 89 轮 356 图 · [🌐 网页画廊](https://zjh1934.github.io/tangtang-archive/) · [按场景](#按场景) · [按发型](#按发型) · [按月份](#按月份) · [台账](ARCHIVE.md) · [主页](README.md)
+
+<a id="r089"></a>
+
+**R089 · 车库比 V**
+
+`SPR-0238` · 黑茶棕低盘髻 · 地下车库 · 冷白灯 · 通勤 · 2026-11 · source=yuanbao ｜ [本轮现场](rounds/20261130cq_garage-v/README.md) · [manifest](rounds/20261130cq_garage-v/manifest.json)
+
+[![01 正面 · R089](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/01_front.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/01_front.png)
+
+**01 正面**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/01_front.png) · [01 终稿 prompt](rounds/20261130cq_garage-v/01_front.md)
+
+[![02 侧身 · R089](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/02_side.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/02_side.png)
+
+**02 侧身**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/02_side.png) · [02 终稿 prompt](rounds/20261130cq_garage-v/02_side.md)
+
+[![03 坐姿 · R089](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/03_seat.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/03_seat.png)
+
+**03 坐姿**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/03_seat.png) · [03 终稿 prompt](rounds/20261130cq_garage-v/03_seat.md)
+
+[![04 特写 · R089](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/04_close.png)](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/04_close.png)
+
+**04 特写**　[看原图](https://github.com/zjh1934/tangtang-archive/raw/main/rounds/20261130cq_garage-v/04_close.png) · [04 终稿 prompt](rounds/20261130cq_garage-v/04_close.md)
+
+> 你让我站黄柱子那儿比个 V，我偏把柱边那道白漆线往你肩上压了两毫米，先站这儿给我看嘛。 ／ 急什么呀，灯才白到我小腿呢，鞋尖朝你点一下，你倒是蹲住。 ／ 俯得比尾灯还低，开衩那道斜边让到你鞋尖前三厘米，鞋我偏还穿着，等你弯腰。 ／ 灯白过了，人也等到了，脚尖朝你刚站的地方点一下，算你乖。
+
+---
 
 <a id="r088"></a>
 

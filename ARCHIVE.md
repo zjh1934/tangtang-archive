@@ -92,3 +92,4 @@
 | R086 | `20261129bo_fuyan-silk-fan-sachet` | 拂烟缂丝团扇与香囊小铺 | `USER-LINLIN-20261129-CHEONGSAM-SHAWL` | 2026-11-29 |
 | R087 | `20261130bp_lantern-wait` | 等灯亮 | `AUT-0007` | 2026-11-30 |
 | R088 | `20261130bq_snow-eave-camera` | 雪檐举机 | `AUT-0032` | 2026-11-30 |
+| R089 | `20261130cq_garage-v` | 车库比 V | `SPR-0238` | 2026-11-30 |
